@@ -1,16 +1,16 @@
 [versions]
-jackson = "3.2.4"
+jackson = "3.3.0"
 kotlin = "2.4.21"
 org-jetbrains-kotlinx = "1.11.0"
 
 [libraries]
 gradleplugin-jreleaser = "org.jreleaser:org.jreleaser.gradle.plugin:1.27.0"
-htmlunit = "org.htmlunit:htmlunit:5.7.0"
+htmlunit = "org.htmlunit:htmlunit:5.9.0"
 jcabi-github = "com.jcabi:jcabi-github:1.11.1"
 jackson-databind = { module = "tools.jackson.core:jackson-databind", version.ref = "jackson" }
 jackson-module-kotlin = { module = "tools.jackson.module:jackson-module-kotlin", version.ref = "jackson" }
 #jackson-datatype-jdk8 = { module = "com.fasterxml.jackson.datatype:jackson-datatype-jdk8", version.ref = "jackson" }
-javapoet = "com.palantir.javapoet:javapoet:0.22.0"
+javapoet = "com.palantir.javapoet:javapoet:0.23.0"
 jsoup = "org.jsoup:jsoup:1.24.1"
 jspecify = "org.jspecify:jspecify:1.0.1"
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "org-jetbrains-kotlinx" }
